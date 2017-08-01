@@ -1,0 +1,1 @@
+Ticket-conductor comes with some sample laravels emails out of the box, all you need to do is set `USE_MAIL=true` in the .env, and also if change the SMTP info in .env, if you want to just test, using mail trap is a very easy start to see some emails. sign up and paste the credentials in the .env
