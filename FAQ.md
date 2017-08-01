@@ -1,4 +1,16 @@
-### How are you currently hosting the demo?
+### What technologies are used?
+
+#### Backend
+* Laravel 5.5
+
+#### Front end
+* Vuejs
+* Vue-router
+* Vuetifyjs
+* Momentjs
+* vuex
+
+#### Hosting
 The demo is currently hosted on AWS. The front end in an S3 bucket statically, and the backend on an EC2 and RDS instance.
 
 ### Will you keep developing on ticket-conductor?
