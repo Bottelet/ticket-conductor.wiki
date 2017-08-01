@@ -7,8 +7,9 @@ The backend is an API written in Laravel
 *     composer install
 *     php artisan migrate --seed
 *     php artisan key:generate
-*     php artisan passport:install
+*     php artisan passport:install (Save the second key to set up the front end)
+*     php artisan serve
 * login in with these credentials Mail: admin@admin.com Password: admin 
 * DONE
 
-How to setup the front end.
+[How to set up the front end](https://github.com/Bottelet/ticket-conductor/wiki/Setting-up-the-frontend)
