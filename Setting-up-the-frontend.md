@@ -1,6 +1,6 @@
 To set-up the frontend you will need to install webpack dev server globally
 
-`npm install webpack-dev-server -g`
+`npm install webpack-dev-server -g` (Might have to do it with sudo)
 
 cd into the frontend project and do an `npm install`
 
